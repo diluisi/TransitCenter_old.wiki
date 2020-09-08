@@ -64,34 +64,35 @@ TransitCenter
 1. Ensure the folder structure matches up with above.
 2. Make the `config.cfg` file.  
 2a. Get a transit feeds API key and write it in either the config file, or the script that makes the config file.
-3. Install all the relevant packages. Note that `osmconvert` is a non-python package required. 
-3. Download the required data into the data folder off google drive, or use `utils.py` to create the necessary data. Note that `utils.py` requires the `county_ids.csv` file to download everything.
-4. Install Jython.
+3. Install all the relevant python packages.  
+3a. If you are planning to run the script to crop the osm file for a specific region, you'll also need to install `osmconvert`.
+4. Download the required data into the data folder off google drive, or use `utils.py` to create the necessary data. Note that `utils.py` requires the `county_ids.csv` file to download everything.
+5. Install Jython.
 
 ### To Produce Transit Travel Times
 
-5. Run `otp_main.py` with the necessary arguments passed in.
+6. Run `otp_main.py` with the necessary arguments passed in.
 
 ### To Produce Fares
 
-5. Run `gtfs_handler.py` to download the necessary GTFS feeds.
-6. Run `otp.py` to build the OpenTripPlanner graph.
-7. Run `fare_otp.py` with the necessary arguments passed in. Currently, there may be cases where the fare calculator fails to calculate a fare since it has not been fully tested. The script will save a json file containing the cases where the fare calculator failed.
+6. Run `gtfs_handler.py` to download the necessary GTFS feeds.
+7. Run `otp.py` to build the OpenTripPlanner graph.
+8. Run `fare_otp.py` with the necessary arguments passed in. Currently, there may be cases where the fare calculator fails to calculate a fare since it has not been fully tested. The script will save a json file containing the cases where the fare calculator failed.
 
 In the future, I may create a script similar to `otp_main.py`, but for fares to have 1 script to build the graph, and run the calculations for all regions, periods and networks.
 
 ### To Produce Transit Travel Times for Historical GTFS Feeds
 
-5. Run `otp_main_historical.py` with the necessary arguments passed in.
+6. Run `otp_main_historical.py` with the necessary arguments passed in.
 
 ### To Produce Transit Travel Times for a Specific Period-Region combination.
 
-5. Run `gtfs_handler.py` to download the necessary GTFS feeds.
-6. Run `otp.py` to build the OpenTripPlanner graph.
-7. Run `otp_handler_rand8.py` with the necessary arguments passed in.
+6. Run `gtfs_handler.py` to download the necessary GTFS feeds.
+7. Run `otp.py` to build the OpenTripPlanner graph.
+8. Run `otp_handler_rand8.py` with the necessary arguments passed in.
 
 ### To Produce Transit Travel Times for a Specific Time-Region combination
 
-5. Run `gtfs_handler.py` to download the necessary GTFS feeds.
-6. Run `otp.py` to build the OpenTripPlanner graph.
-7. Run `otp_handler.py` with the necessary arguments passed in.
+6. Run `gtfs_handler.py` to download the necessary GTFS feeds.
+7. Run `otp.py` to build the OpenTripPlanner graph.
+8. Run `otp_handler.py` with the necessary arguments passed in.
