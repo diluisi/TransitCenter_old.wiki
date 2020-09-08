@@ -19,7 +19,7 @@ TransitCenter
 │   │   │   │   ├── country_boundaries.geojson
 │   │   │   │   ├── region_boundary.geojson
 │   │   │   │   ├── tract_poly.geojson
-│   │   │   │   └── tract_pts.csv
+│   │   │   │   └── tract_pts.csv # fare calculator will only calculate tracts instead of block groups
 │   │   │   ├── gtfs
 │   │   │   │   ├── gtfs_realtime
 │   │   │   │   └── gtfs_static # in here is where the feeds will be downloaded to
