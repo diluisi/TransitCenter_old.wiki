@@ -64,7 +64,7 @@ TransitCenter
 1. Ensure the folder structure matches up with above.
 2. Make the `config.cfg` file.  
 2a. Get a transit feeds API key and write it in either the config file, or the script that makes the config file.
-3. Install all the relevant packages. Note that `osmconvert` is the non-python package required. 
+3. Install all the relevant packages. Note that `osmconvert` is a non-python package required. 
 3. Download the required data into the data folder off google drive, or use `utils.py` to create the necessary data. Note that `utils.py` requires the `county_ids.csv` file to download everything.
 4. Install Jython.
 
